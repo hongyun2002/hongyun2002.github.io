@@ -1,7 +1,7 @@
 - id: hybridemo
   title: "Sequential Trajectories and Simultaneous Blending: Multi-Emotion Modeling for Instruction-Following TTS"
   authors: "Yan Zhou, <strong>Yun Hong</strong>, Yang Feng"
-  venue: "arXiv preprint · 2026"
+  venue: "AAAI · 2027"
   image: /images/hybridemo.png
   image_alt: "HybridEmo training framework with separate rewards for emotional trajectories and blends"
   summary: "Instruction-following speech synthesis with sequential emotional trajectories and simultaneous emotion blending."

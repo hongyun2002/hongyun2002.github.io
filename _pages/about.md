@@ -17,6 +17,7 @@ redirect_from:
 <section class="home-section" aria-labelledby="news-heading">
   <h2 id="news-heading">News</h2>
   <ul class="dated-list news-list">
+    <li><time datetime="2026-12">2026.12</time><span>Our work on instruction-following multi-emotion TTS, <a href="https://arxiv.org/abs/2608.30325" target="_blank" rel="noopener noreferrer">HybridEmo</a>, has been accepted to <strong>AAAI 2027</strong>.</span></li>
     <li><time datetime="2026-04">2026.04</time><span>Two papers accepted to <strong>Findings of ACL 2026</strong>.</span></li>
     <li><time datetime="2024-12">2024.12</time><span>One paper accepted to <strong>AAAI 2025</strong>.</span></li>
   </ul>
