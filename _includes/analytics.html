@@ -1,13 +1,19 @@
 {% if page.analytics != false and site.google_analytics_id %}
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', "{{ site.google_analytics_id }}");
-</script>
-
+<div class="site-privacy" data-measurement-id="{{ site.google_analytics_id | escape }}" data-site-url="{{ site.url | escape }}" hidden>
+  <button class="privacy-settings" type="button" aria-controls="analytics-choice" aria-expanded="false">Privacy settings</button>
+  <section id="analytics-choice" aria-label="Visitor analytics" hidden>
+    <p>This site uses optional Google Analytics cookies to count visits and understand visitors’ approximate locations. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a></p>
+    <div><button type="button" data-choice="allow">Allow analytics</button> <button type="button" data-choice="decline">Decline</button></div>
+  </section>
+</div>
+<style>
+.site-privacy { margin: 0 auto 20px; max-width: 1160px; padding: 0 24px; font: 13px/1.5 system-ui, sans-serif; color: #233044; }
+.site-privacy button { font: inherit; color: #285b8e; background: #fff; border: 1px solid #b8c8da; border-radius: 5px; padding: 5px 12px; cursor: pointer; }
+.site-privacy .privacy-settings { border: 0; padding: 3px 0; text-decoration: underline; }
+.site-privacy section { position: fixed; z-index: 20; right: 12px; bottom: 12px; width: min(380px, calc(100% - 24px)); box-sizing: border-box; padding: 14px 16px; border: 1px solid #dbe4ee; border-radius: 8px; background: #fff; box-shadow: 0 2px 12px rgba(28,44,64,.12); }
+.site-privacy section p { margin: 0 0 9px; font: inherit; }
+.site-privacy a { color: #285b8e; text-decoration: underline; }
+@media print { .site-privacy { display: none; } }
+</style>
+<script defer src="{{ '/assets/js/analytics.js' | relative_url }}"></script>
 {% endif %}
