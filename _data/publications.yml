@@ -1,3 +1,13 @@
+- id: cueduet
+  title: "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue"
+  authors: "<strong>Yun Hong</strong>, Yan Zhou, Yang Feng"
+  venue: "ICLR · 2027"
+  image: /images/cueduet.png
+  image_alt: "CueDuet uses a text teacher to guide word choice and a speech teacher to guide vocal delivery."
+  summary: "CueDuet uses dual-stream on-policy distillation to help speech models adapt both wording and tone to a speaker’s emotion and age."
+  paper: https://arxiv.org/abs/2612.36528
+  code: https://github.com/ictnlp/CueDuet
+
 - id: hybridemo
   title: "Sequential Trajectories and Simultaneous Blending: Multi-Emotion Modeling for Instruction-Following TTS"
   authors: "Yan Zhou, <strong>Yun Hong</strong>, Yang Feng"
