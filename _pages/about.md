@@ -26,7 +26,7 @@ redirect_from:
 
 <section class="home-section publications" aria-labelledby="publications-heading">
   <div class="section-heading">
-    <h2 id="publications-heading">Selected Publications</h2>
+    <h2 id="publications-heading">Publications</h2>
     <a class="section-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
   </div>
   {% include home-publications.html %}
